@@ -1,54 +1,51 @@
-<h1 align="center">Hey, I'm Mijanur Rahaman 👋</h1>
-<p align="center">Full-Stack Web Developer • Builder of real, working systems • Focused on clarity & execution</p>
+<h1 align="center">Hello 👋, I'm Mijanur Rahaman</h1>
+<p align="center">Full Stack Web Developer • Learner • Builder</p>
 
 ---
 
-### What I Actually Do
-I design and build practical web applications that solve real problems.  
-No over-engineering. No copy-paste frameworks.  
-My goal is always the same: **clean UI, stable backend, and predictable performance.**
+### 👨‍💻 About Me
+I build practical systems that real people use.  
+My goal is to turn ideas into functional, stable and user-friendly web applications.  
+I prefer clarity over complexity, and usability over unnecessary features.
+
+- 🔭 Currently working on: **Full-Stack Web Projects & Client Systems**
+- 🌱 Learning: **Advanced React, Clean PHP Architecture, and Modern Design Systems**
+- 💡 Interests: Web Systems, UI Logic, Problem-Solving, Digital Business Workflows
+- 📫 Contact: **mijanur001999@gmail.com**
 
 ---
 
-### Current Focus
-- Improving component-driven UI architecture (React + Tailwind)
-- Writing cleaner backend logic using structured PHP + MySQL
-- Learning how to ship faster without breaking things
-
----
-
-### Core Skills
+### 🛠️ Tech Stack
 
 **Frontend**
 - HTML • CSS • JavaScript
 - React.js • Tailwind CSS
 
 **Backend**
-- PHP (Core + Basics of MVC)
-- MySQL (Schema Planning, Indexing, Stored Queries)
+- PHP (Core + Structured Logic)
+- MySQL (Schema Planning, Query Efficiency)
 
-**Tools**
+**Other Tools**
 - Git & GitHub
-- WordPress (Custom & Dynamic Setup)
-- Figma (UI Layout Planning)
+- WordPress (Dynamic & Custom Theme Workflow)
+- Figma (UI Layout + System Thinking)
 
 ---
 
-### Representative Projects
+### 📌 Featured Projects
+| Project | Description | Stack |
+|--------|-------------|-------|
+| **MSB Carrom Pool** | Real-money skill-based online carrom system with wallet management | PHP, MySQL, JS |
+| **Dream Point School System** | Admission, marksheet & ID automation for a real school | PHP, MySQL, HTML/CSS |
+| **Habit Tracker App** | Local persistence, animated UI & theme toggle | React, Tailwind |
 
-| Project | What It Does | Why It Matters | Stack |
-|--------|--------------|----------------|-------|
-| **MSB Carrom Pool** | Real-money skill-based board game system | Handles user balance + deposit/withdraw workflows | PHP, MySQL, JS |
-| **Dream Point School System** | Manages admission, marksheet, ID cards | Replaces repetitive manual admin tasks | PHP, MySQL, HTML/CSS |
-| **Habit Tracker App** | Tracks habits with local persistence | Shows understanding of UI state + animations | React, Tailwind |
-
-> I build things that **people actually use**, not just demo projects.
+> Not demo apps. These solve real workflow problems.
 
 ---
 
-### GitHub Stats (because everyone shows them)
+### 📊 GitHub Analytics
 <div align="center">
-  
+
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mijanur9&show_icons=true&theme=tokyonight)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mijanur9&layout=compact&theme=tokyonight)
 
@@ -56,9 +53,8 @@ My goal is always the same: **clean UI, stable backend, and predictable performa
 
 ---
 
-### How to Contact Me
-- Email: **mijanur001999@gmail.com**
+### 🌍 Social Links
 - GitHub: **https://github.com/mijanur9**
 - LinkedIn: **https://www.linkedin.com/in/mijanur9/**
 
-If you want to collaborate, bring **clear requirements and reasonable timelines**.
+<p align="center">If you want to collaborate, bring clarity and real goals.</p>
